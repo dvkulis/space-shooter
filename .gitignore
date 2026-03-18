@@ -1,0 +1,14 @@
+# Ambiente virtual (não enviar)
+venv/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Configs do VS Code
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
